@@ -1,23 +1,19 @@
 function Header(){
 
-    return(
+  return(
 
-        <header>
-            <h1>My Website</h1>
-            <nav>
-                <ul>
-                    <li> <a href="#"> Home </a></li>
-                    <li> <a href="#"> About </a></li>
-                    <li> <a href="#"> Service </a></li>
-                    <li> <a href="#"> Contact </a></li>
-                </ul>
-            </nav>
-            <hr></hr>
-        </header>
-    );
-
+      <header className="headers">
+        <img className="Image" src="/src/assets/react.svg"/>
+        <nav>
+          <ul className="nav-list">
+            <li>Home</li>
+            <li>Pricing</li>
+            <li>Contact</li>
+            <li>About</li>
+          </ul>
+        </nav>
+      </header>
+  )
 }
-
-
 
 export default Header

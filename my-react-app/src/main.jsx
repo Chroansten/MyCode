@@ -1,6 +1,8 @@
 import { createRoot } from 'react-dom/client'
 import './index.css'
 import App from './App.jsx'
+import  Header from "./Header.jsx"
+import Footer from "./Footer.jsx"
 
 createRoot(document.getElementById('root')).render(
   <>
@@ -45,30 +47,5 @@ function MainComponent(){
         </ol>
 
     </main>
-  )
-}
-function Header(){
-
-  return(
-
-      <header>
-        <img src="/src/assets/react.svg" width='40px'/>
-        <nav>
-          <ul className="nav-list">
-            <li>Home</li>
-            <li>Pricing</li>
-            <li>Contact</li>
-            <li>About</li>
-          </ul>
-        </nav>
-      </header>
-  )
-}
-
-function Footer(){
-  return(
-    <footer>
-      <small>© 2025 Cala's development. All rights reserved.</small>
-    </footer>
   )
 }

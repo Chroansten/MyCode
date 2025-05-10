@@ -124,7 +124,18 @@ button:focus-visible {
 }
 
 .nav-list{
-  display: flexbox;
+  display: flex;
   list-style: none;
-  align
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+.nav-list li{
+  margin-right: 10px;
+}
+.headers{
+  display: flex;
+}
+.Image{
+  width: 55px;
 }

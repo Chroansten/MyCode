@@ -1,12 +1,9 @@
 function Footer(){
-    return(
-        <footer>
-            <p>
-                &copy; {new Date().getFullYear()} MY WEBSITES TESTING 
-            </p>
-        </footer>
-    );
-
+  return(
+    <footer>
+      <small>© {new Date().getFullYear()} Cala's development. All rights reserved.</small>
+    </footer>
+  )
 }
 
 export default Footer
