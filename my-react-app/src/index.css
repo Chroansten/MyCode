@@ -139,3 +139,19 @@ button:focus-visible {
 .Image{
   width: 55px;
 }
+.Div1{
+  display: flex;
+  color: cyan;
+  align-items: center;
+
+}
+.Header1{
+  margin-left: 20px;
+}
+.ul-design{
+  margin-left: 20px;
+}
+::marker{
+  color:cyan;
+  font-size: 30px;
+}

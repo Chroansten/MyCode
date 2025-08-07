@@ -1,0 +1,14 @@
+<div.container>
+    <header>
+        <nav>
+            <img/>
+            <span></span>
+        </nav>
+    </header>
+    <main>
+        <h1></h1>
+        <ul>
+            <li></li> x5
+        </ul>
+    <main>
+</div.container>
